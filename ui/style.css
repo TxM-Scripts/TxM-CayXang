@@ -1,0 +1,147 @@
+@font-face {
+    font-family: "PurpleSmile.gfx";
+    src: url("../font/PurpleSmile.gfx");
+}
+
+body {
+        font-family: "PurpleSmile", sans-serif;
+    background: none !important;
+}
+
+.fuelManage {
+    position: absolute;
+    right: 10vw;
+    top: 25vh;
+    padding: 1vh;
+    border-radius: 5px;
+    background: #000000a1;
+    color: white;
+    width: 16vw;
+    border: 1px solid #ffffff24;
+    box-shadow: 0 0 20px #000000cf;
+}
+
+#title {
+    background: linear-gradient(13deg, #9f05ce, #d9237f80);
+    padding: 2vh;
+    border-radius: 5px;
+    box-shadow: 0 0 20px purple;
+}
+
+#title h1 {
+    font-weight: 200;
+    font-style: normal;
+    font-size: 3vh;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.397);
+    line-height: 3vh;
+    font-weight: bold;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+#qttyToAdd {
+    margin-top: 2vh;
+}
+
+#qttyToAdd label {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 1.25vh;
+    margin-bottom: 0.5vh;
+
+}
+
+#qttyToAdd .d-flex {
+    align-items: flex-end;
+    gap: 0.5vw;
+}
+
+#qttyToAdd input {
+    font-family: "PurpleSmile", sans-serif;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 2vw;
+    border-bottom: 2px solid white;
+    width: 5vw;
+    text-align: center;
+    height: 40px;
+    line-height: 1;
+    padding: 0;
+    margin: 0;
+    display: inline-block;
+    vertical-align: bottom;
+}
+
+#qttyToAdd h1 {
+    margin: 0;
+    padding: 0;
+    font-size: 2vw;
+    line-height: 45px;
+
+}
+
+#qttyToPay {
+    color: #8aff8a;
+    font-size: 1vw;
+    text-align: center;
+    font-family: "PurpleSmile", sans-serif;
+}
+
+#toPay {
+    font-size: 2.2vw;
+    text-shadow: 0 0 10px #8aff8a;
+    font-family: "PurpleSmile", sans-serif;
+}
+
+.buyButton {
+    background-color: white;
+    border-radius: 5px;
+    transition: all 0.3s;
+    padding: 0.5vh;
+    color: black;
+    font-weight: bold;
+    font-size: 2vh;
+    width: 100%;
+    text-align: center;
+}
+
+.buyButton:hover {
+    background-color: white;
+    cursor: pointer;
+}
+
+.fuelProgbar {
+    display: flex;
+    flex-direction: column-reverse;
+    margin: 2vh 1vw 0 1vw;
+    border: 1px solid #ffffff52;
+    border-radius: 5px;
+    width: 2vw;
+    height: 18vh;
+    box-shadow: 0 0 20px #ffffff57;
+    background-color: #ffffff36;
+}
+
+.newProgbar {
+    width: 100%;
+    height: 0%;
+    background-color: #8aff8a;
+    transition: 0.5s ease-in-out all;
+}
+
+.depotProgbar {
+    width: 100%;
+    height: 0%;
+    border-radius: 0 0 5px 5px;
+    background: orange;
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input:focus {
+    outline: none;
+}
